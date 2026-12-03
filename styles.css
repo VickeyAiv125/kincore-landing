@@ -247,8 +247,6 @@ h1, h2, h3 {
 }
 
 .eyebrow.light { color: #ffe0c8; }
-.eyebrow.blue { color: #2563eb; }
-[data-theme="dark"] .eyebrow.blue { color: #60a5fa; }
 
 .hero {
   display: grid;
